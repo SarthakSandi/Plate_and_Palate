@@ -1,0 +1,11 @@
+[
+    { "name": "Bakery", "image": "https://cdn.pixabay.com/photo/2017/12/19/08/34/cup-3027577_640.jpg" },
+    { "name": "Beverages", "image": "https://cdn.pixabay.com/photo/2024/04/25/03/42/ai-generated-8718850_640.jpg" },
+    { "name": "Snacks", "image": "https://cdn.pixabay.com/photo/2014/10/19/20/59/hamburger-494706_1280.jpg" },
+    { "name": "Main Course", "image": "https://cdn.pixabay.com/photo/2016/03/18/17/32/eat-1265385_1280.jpg"},
+    { "name": "Salad", "image": "https://plus.unsplash.com/premium_photo-1673590981774-d9f534e0c617?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2FsYWR8ZW58MHx8MHx8fDA%3D "},
+    { "name": "Breakfast", "image": "https://plus.unsplash.com/premium_photo-1676106623583-e68dd66683e3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YnJlYWtmYXN0fGVufDB8fDB8fHww "},
+    { "name": "Dinner", "image": "https://plus.unsplash.com/premium_photo-1676106623583-e68dd66683e3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YnJlYWtmYXN0fGVufDB8fDB8fHww "},
+    { "name": "Healthy", "image": "https://plus.unsplash.com/premium_photo-1676106623583-e68dd66683e3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YnJlYWtmYXN0fGVufDB8fDB8fHww "}
+  ]
+  

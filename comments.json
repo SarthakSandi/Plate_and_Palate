@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "recipeId": 19,
+    "userId": 1,
+    "username": "Janvi",
+    "comment": "I tried this and it turned out to be really amazing",
+    "replies": [
+      {
+        "replyId": 1,
+        "userId": 1,
+        "username": "Janvi",
+        "reply": "I completely agree with this comment!"
+      },
+      {
+        "replyId": 2,
+        "userId": 24,
+        "username": "Sarthak",
+        "reply": "I completely agree with this comment!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "name": "Janvi",
+    "email": "tjanvi2206@gmail.com",
+    "password": "$2a$08$v01I7td88ZF1WSTU9YdgMOjx2fJzzHgdgaTqHQcWcUDiVeaynjuSO",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJ0amFudmkyMjA2QGdtYWlsLmNvbSIsImlhdCI6MTcyODUzNDY5NSwiZXhwIjoxNzI4NTM4Mjk1fQ.hLqIi7GsO_mxbVSg0KOfdK9ZZcgTlxXqE_oyAknvZu8"
+  },
+  {
+    "id": 2,
+    "name": "sanchit",
+    "email": "sanchit22@gmail.com",
+    "password": "$2a$08$Di5PLgS1tLPd.3beJHZh7.xxLBqiaPM29RG27rpsj1VZsvjBzx7XW"
+  },
+  {
+    "id": 3,
+    "name": "Rachit",
+    "email": "rachit12@gmail.com",
+    "password": "$2a$08$cRG//2Pe5tmYZwlK7jwhF.0ey5p5D8RzfXacQsZeUQO..lyPEgbae"
+  },
+  {
+    "id": 4,
+    "name": "Rachit",
+    "email": "rachit4824.be22@chitkara.edu.in",
+    "password": "$2a$08$Pb8VAWdQMfyK/uqx.dSKK.jR7SCXiVujXHaw87pY9.XMAmMoSXs7i"
+  },
+  {
+    "id": 5,
+    "name": "hajshd",
+    "email": "as@hh",
+    "password": "$2a$08$xr7n.q57FHSXvJ9Mp3Xlh.MPx/8kNNCmq.YgGdbGh5.X9zsgrju/e"
+  },
+  {
+    "id": 6,
+    "name": "ffgghy",
+    "email": "gdhjdshjfh@hjkj",
+    "password": "$2a$08$pfiXhsct.yRj1NJC1GZc0.zThGOpHgW8EMD1PXN.Dg6sf2qHPzUM."
+  },
+  {
+    "id": 7,
+    "name": "11",
+    "email": "hasgd@hh",
+    "password": "$2a$08$NkADKqdeVH5.qk/zh3h4F.iYB8Nq1wCr0.LB.PKhG4QioaD1qcRQ6"
+  },
+  {
+    "id": 8,
+    "name": "Stellar",
+    "email": "stellar@gmail.com",
+    "password": "$2a$08$EYgLQlk4smjClg5F6StZZOo8/yUio7lvqC6eLFXJfv0/1skSal2Cq",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OCwiZW1haWwiOiJzdGVsbGFyQGdtYWlsLmNvbSIsImlhdCI6MTcyODMyODE1OSwiZXhwIjoxNzI4MzMxNzU5fQ.aSC-IJakC_na9hTduhpBx9OJq4QmWkj45xJMOpzRtZY"
+  },
+  {
+    "id": 9,
+    "name": "Alphie",
+    "email": "alphie@gmail.com",
+    "password": "$2a$08$9544.Q0FwFdgJTAlAdqwlOqrWJF1K1gWXJdGKkyqDOtGm3TgLFhfC",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OSwiZW1haWwiOiJhbHBoaWVAZ21haWwuY29tIiwiaWF0IjoxNzI4MzI5MTI0LCJleHAiOjE3MjgzMzI3MjR9.kovxwiKh2TL_luVg_keBx2jdDvpgpT2AB05i4Q3LxSw"
+  },
+  {
+    "id": 10,
+    "name": "bunny",
+    "email": "bunny@gmail.com",
+    "password": "$2a$08$uc2.y.VFXeSFst2zyaQLkeScSramZayIWnHu/zYX50.zViYJ6p0j.",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAsImVtYWlsIjoiYnVubnlAZ21haWwuY29tIiwiaWF0IjoxNzI4MzI5MjU3LCJleHAiOjE3MjgzMzI4NTd9.v5L-Smi99WK3UqCFvVnnjSgcI1YHXNOdbSmQS0C9qW8"
+  },
+  {
+    "id": 11,
+    "name": "wtgeg",
+    "email": "awwge@egeg.com",
+    "password": "$2a$08$npvnTkuP.OKL5SwRxUTDSOwwzZr5q2xo.oFLr1LhPLZ21PTYwM7ru",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsImVtYWlsIjoiYXd3Z2VAZWdlZy5jb20iLCJpYXQiOjE3MjgzMzA1OTAsImV4cCI6MTcyODMzNDE5MH0.HFZiLQuS-Ma01Nn0MnZfTwK4xylfm5WfNUn7ewQZ2Kw"
+  },
+  {
+    "id": 12,
+    "name": "afvass",
+    "email": "asfsf@gmail.com",
+    "password": "$2a$08$8N61PUeJeDojbmI0YimMYOsKIczxTBETPs4YgMDRWNQ4yTUXfGNEC",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIsImVtYWlsIjoiYXNmc2ZAZ21haWwuY29tIiwiaWF0IjoxNzI4MzMxMTkwLCJleHAiOjE3MjgzMzQ3OTB9.4Vg-8BrWwxi3DdGtKmPoXJoYuBgY85A8xhpn5vOsd8k"
+  },
+  {
+    "id": 13,
+    "name": "mithi",
+    "email": "mithi@gmail.com",
+    "password": "$2a$08$WabZX0xsxAGagvPCAd.22.L/3kph/DGw6Eyqm.F7XAGi1LYYgOIg2",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsImVtYWlsIjoibWl0aGlAZ21haWwuY29tIiwiaWF0IjoxNzI4MzMxMjE4LCJleHAiOjE3MjgzMzQ4MTh9.F2ltBVb5JbUVQl2sZyNAg_0mbzU96zUcBnbND2XhU_0"
+  },
+  {
+    "id": 14,
+    "name": "Gappu",
+    "email": "Gappu@gmail.com",
+    "password": "$2a$08$nuvTvop0Ca3RaBEHbpQaHO39heEPx7qF9bNOQk5CNZqAmzJKbcBS.",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTQsImVtYWlsIjoiR2FwcHVAZ21haWwuY29tIiwiaWF0IjoxNzI4MzMxNDM5LCJleHAiOjE3MjgzMzUwMzl9.2dKWp5txvKT3mid0yZ56cXxJTUc2P9qCNgBWY-EP0CA"
+  },
+  {
+    "id": 15,
+    "name": "Matangini Gupta",
+    "email": "mata@gmail.com",
+    "password": "$2a$08$J7uwHsjGnqi6rUWIzXX6Q.IidT8WHlaOHpPwpw7r3ZnPva26fQAmi",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTUsImVtYWlsIjoibWF0YUBnbWFpbC5jb20iLCJpYXQiOjE3MjgzMzQyMDcsImV4cCI6MTcyODMzNzgwN30._C57XWvqu0tBQp5F7XaPhc0WmIUOJCFvnORsa_FXSx4"
+  },
+  {
+    "id": 16,
+    "name": "Gurwinder Singh",
+    "email": "sanjivkusum5@gmail.com",
+    "password": "$2a$08$Vc8UZn98jaS9l/HdSYmZ9eAHwwAv.JVAGvZOQKV/HEUVHdFJ48hv.",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTYsImVtYWlsIjoic2Fuaml2a3VzdW01QGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNDI4MCwiZXhwIjoxNzI4MzM3ODgwfQ.8ixjKrKr19Z9WV98GFGCrZDz8ogg6yQuGA4q5rCuxig"
+  },
+  {
+    "id": 17,
+    "name": "rachit",
+    "email": "rachit@gmail.com",
+    "password": "$2a$08$9WMr/1bHzP6ON/zpo4zfauM4ro6b1jJ5QNJU5l2b7J0iRiC8PnD22",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTcsImVtYWlsIjoicmFjaGl0QGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNTEyOCwiZXhwIjoxNzI4MzM4NzI4fQ.c9vwLmxcTyNp3CY9sCHhNRuvxVUShLhfa1hTPDFV6ts"
+  },
+  {
+    "id": 18,
+    "name": "Rachit",
+    "email": "rachi1@gmail.com",
+    "password": "$2a$08$cAPyDVEMdmswsZA3Inxj3eQulUDG6TrbQ3rlcDq9qHqMkjbImwoz6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTgsImVtYWlsIjoicmFjaGkxQGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNTY2NywiZXhwIjoxNzI4MzM5MjY3fQ.nz9RYBBYh_qXN5_v34BGZLXn8LbX5g-l4ChVBfTN9ec"
+  },
+  {
+    "id": 19,
+    "name": "jhhjasvc",
+    "email": "mitz@gmail.com",
+    "password": "$2a$08$kU/iBJOhgh1bw7SDpPHEFeUwei9Y520URUI.hXBKsI8kpGxLQ9cqa",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTksImVtYWlsIjoibWl0ekBnbWFpbC5jb20iLCJpYXQiOjE3MjgzMzY0MjAsImV4cCI6MTcyODM0MDAyMH0._e06sgJy2yitkIDHon58utedHIh6KDsrLQ1MVR7M8bQ"
+  },
+  {
+    "id": 20,
+    "name": "stelleya",
+    "email": "Stellu@gmail.com",
+    "password": "$2a$08$NmeDzLftQS9GB3JDJ3Aaz.SXZ6IVp/HSaztWUG.7OhaqY28AmNmnu",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjAsImVtYWlsIjoiU3RlbGx1QGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNjcyMiwiZXhwIjoxNzI4MzQwMzIyfQ.ofykDv2dP4RPlpVq9q4Z3T4PfhdHRnqSUDtTxseJ7SI"
+  },
+  {
+    "id": 21,
+    "name": "stelli",
+    "email": "stelli@gmail.com",
+    "password": "$2a$08$VKdi6/AtYFzIDkWKhJfVBON2IBt6lEDV1hrZAtNWeTik.D/sxuzXu",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjEsImVtYWlsIjoic3RlbGxpQGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNjgzNywiZXhwIjoxNzI4MzQwNDM3fQ.v33QPgT4IxMkPV9-piCkS3qPaLINiuvLWXRbuCFR0_s"
+  },
+  {
+    "id": 22,
+    "name": "mat",
+    "email": "mat@gmail.com",
+    "password": "$2a$08$/D5sa0mGmiH9R68HPK5YgeW9dx8longYYlw.m7puu2iW3uRIaNj6O",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjIsImVtYWlsIjoibWF0QGdtYWlsLmNvbSIsImlhdCI6MTcyODMzNzgwNCwiZXhwIjoxNzI4MzQxNDA0fQ.gn3wB9W7xqyF6SgjZw7JYWUgWOiyHN17HRjBZigy4Zk"
+  },
+  {
+    "id": 23,
+    "name": "Kritika",
+    "email": "kritikagarg351@gmail.com",
+    "password": "$2a$08$M1bL/vBqOmbLi6mbWyqNfuC9M1VzZoh8xjzyEvjjA/hT8.Nh5n/4m",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjMsImVtYWlsIjoia3JpdGlrYWdhcmczNTFAZ21haWwuY29tIiwiaWF0IjoxNzI4MzY2MzM1LCJleHAiOjE3MjgzNjk5MzV9.pa3NkEKPDcFRPI5hQ6OW1zXkB2kGVisZuPKyD4bsU0A"
+  },
+  {
+    "id": 24,
+    "name": "Sarthak",
+    "email": "Sarthak@gmail.com",
+    "password": "$2a$08$s0a.unk2u3/wXYSQhl6X8./xTJRLk2X2j36/4mS8qH/hh5O2sUjy6",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjQsImVtYWlsIjoiU2FydGhha0BnbWFpbC5jb20iLCJpYXQiOjE3MzI3NzU4NzgsImV4cCI6MTczMjc3OTQ3OH0.UdAbDVSKk8WA50GAn2TepbdzAUsJp9qP13LxZHD9DHw"
+  },
+  {
+    "id": 25,
+    "name": "Sandu",
+    "email": "sandu@gmail.com",
+    "password": "$2a$08$2sS83BsbV/5bB9WYJx3k4ea.XT60z7LgV77iioptMbyVy6kxHnYg2",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjUsImVtYWlsIjoic2FuZHVAZ21haWwuY29tIiwiaWF0IjoxNzMyNzc2ODA4LCJleHAiOjE3MzI3ODA0MDh9.-lcM7vpxajKH8XwBiL8znMRs5XdY2lUXBwce-TMFkLA"
+  },
+  {
+    "id": 26,
+    "name": "parth",
+    "email": "part@gmail.com",
+    "password": "$2a$08$BzDogBiyIsAwMTecBpGR6udULpg519.h.WCrfgDRklQKzqiysOnie",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjYsImVtYWlsIjoicGFydEBnbWFpbC5jb20iLCJpYXQiOjE3MzI3Nzc1MzMsImV4cCI6MTczMjc4MTEzM30.YPmzdDlgB2hDduUIC2yMI5MPWm1JLpY_rP4bxbWmruo"
+  },
+  {
+    "id": 27,
+    "name": "parth",
+    "email": "parth123@gmail.com",
+    "password": "$2a$08$P/UBqCC/cs66ZpfzrDQfn.Yx6v5DpRdTpGXLL4SMbOjePUi9dFMLm",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjcsImVtYWlsIjoicGFydGgxMjNAZ21haWwuY29tIiwiaWF0IjoxNzMyNzc3NjY0LCJleHAiOjE3MzI3ODEyNjR9.mmet2QoZnKWyP8CbDzxzeMrxHq4Mp8EA1i8lCmVucQk"
+  },
+  {
+    "id": 28,
+    "name": "abc",
+    "email": "abc@gmail.com",
+    "password": "$2a$08$IEuYy5Yl4dQbRZa9ogpU0uc0e9Y2XCcXaqt8cnfuIjuACuMe9Ffau",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjgsImVtYWlsIjoiYWJjQGdtYWlsLmNvbSIsImlhdCI6MTczMjc3ODQ3MSwiZXhwIjoxNzMyNzgyMDcxfQ.kxsbWlEwCpupEaNekwTwCsEJ-y19DU33aoStrcPt1SU"
+  },
+  {
+    "id": 29,
+    "name": "abcd",
+    "email": "abcd@gmail.com",
+    "password": "$2a$08$AMF3A77XiAIoEA1bK9/UAO0MYdV71cvvp0reXCacfDBip864aEwTi",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MjksImVtYWlsIjoiYWJjZEBnbWFpbC5jb20iLCJpYXQiOjE3MzI3ODUxMjMsImV4cCI6MTczMjc4ODcyM30.dBESrMvOpL9Ccfl0vTo23IQEl3w-U3EI79DCXuLgRAg"
+  },
+  {
+    "id": 30,
+    "name": "qwerty",
+    "email": "qwerty@gmail.com",
+    "password": "$2a$08$onJaYYwjxCMRek.aCkbb5.4zr4IysI0ivYYAklqBwXxSYU4Q5aR5u",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzAsImVtYWlsIjoicXdlcnR5QGdtYWlsLmNvbSIsImlhdCI6MTczMjc4NTI5MiwiZXhwIjoxNzMyNzg4ODkyfQ.pcqYFNy7jncBEockr23g4f3d-3aXiGxupB8H7VVTHns"
+  },
+  {
+    "id": 31,
+    "name": "cow",
+    "email": "cow@gmail.com",
+    "password": "$2a$08$Y61hcIx0ahZLEI5s52EX4O5RxdzZY6r5DOQuKXkEN4r3bcpgX1mey",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzEsImVtYWlsIjoiY293QGdtYWlsLmNvbSIsImlhdCI6MTczMjc4Nzk2MiwiZXhwIjoxNzMyNzkxNTYyfQ.sVoHVKP5vFgiUAyrzZSoSm8Khgbe97qkk2u6C3xwV7g"
+  },
+  {
+    "id": 32,
+    "name": "hi",
+    "email": "hello@gmail.com",
+    "password": "$2a$08$fOBi1Rqdg5bcNTBoEBELTe6IeEQ.0ocnzbXa/5KYcJeVYfu.fAKx2",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzIsImVtYWlsIjoiaGVsbG9AZ21haWwuY29tIiwiaWF0IjoxNzMyODU5Mzk0LCJleHAiOjE3MzI4NjI5OTR9.62lo_363poQw_aDLg6B5yup996Pj3gicQzTqjAJJvJg"
+  },
+  {
+    "id": 33,
+    "name": "kabir",
+    "email": "kabir@gmail.com",
+    "password": "$2a$08$ULpdgXNdbfu8a/U5EAoOo.bwZ2.j4hBXxDR3eRkY0HONDHZ0v4Eyu",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzMsImVtYWlsIjoia2FiaXJAZ21haWwuY29tIiwiaWF0IjoxNzMzMDM3MTM3LCJleHAiOjE3MzMwNDA3Mzd9.gYxnOxKw-z4cgyA1IPxO_zXtOPtMYIsm-37z6N_FE3Q"
+  },
+  {
+    "id": 34,
+    "name": "Sarthak",
+    "email": "srthksandal@gmail.com",
+    "password": "$2a$08$TC0JcLRmB9/pjaKPdAaip.cKwkamu.PEWmd8Yuw.f1RyUAFw8G7Hi",
+    "followers": [],
+    "following": [],
+    "posts": [],
+    "savedRecipes": [],
+    "profilePicture": "profilePicture/default-profile.jpg",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzQsImVtYWlsIjoic3J0aGtzYW5kYWxAZ21haWwuY29tIiwidXNlcm5hbWUiOiJTYXJ0aGFrIiwiaWF0IjoxNzYwNDI1Njg1LCJleHAiOjE3NjA0MjkyODV9.VuswC-6HJXopZ3XyMUkfTksY4Qoe0bZB4UVK7gZqu14"
+  },
+  {
+    "id": 35,
+    "name": "Sarthak",
+    "email": "sarthak@gmail.com",
+    "password": "$2a$08$NX8OprlE5rlZ7H0Tf5g7oeet/ibr8QaPW8zy0LLhV1NKinVPfQc6.",
+    "followers": [],
+    "following": [],
+    "posts": [],
+    "savedRecipes": [],
+    "profilePicture": "profilePicture/default-profile.jpg",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzUsImVtYWlsIjoic2FydGhha0BnbWFpbC5jb20iLCJ1c2VybmFtZSI6IlNhcnRoYWsiLCJpYXQiOjE3NjA0MzI0MzEsImV4cCI6MTc2MDQzNjAzMX0.OMEUkwiyT4P4C4Mw6YrvOoSMkNF7JhtsHr_1Tk-N1v0"
+  },
+  {
+    "id": 36,
+    "name": "Ritika",
+    "email": "ritika@gmail.com",
+    "password": "$2a$08$RBH22gI7qS/zm5Ftn1tgfO8ZM61pvE769CWmg5VtbMkNglMOhAALO",
+    "followers": [],
+    "following": [],
+    "posts": [],
+    "savedRecipes": [],
+    "profilePicture": "profilePicture/default-profile.jpg",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzYsImVtYWlsIjoicml0aWthQGdtYWlsLmNvbSIsInVzZXJuYW1lIjoiUml0aWthIiwiaWF0IjoxNzYzMzk5NTk4LCJleHAiOjE3NjM0MDMxOTh9.SedKdSs2v1n7h5Tvvl6GWhFjEQdAFTBj38zBDNEq-ZM"
+  }
+]
